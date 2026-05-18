@@ -1,0 +1,38 @@
+2026-05-18 22:38:37 | DEBUG    | trading_bot | Logging initialised — file=C:\Users\kultzuki\Coding\Assignment\trading\trading_bot.log (DEBUG+), console (INFO+).
+2026-05-18 22:38:37 | DEBUG    | trading_bot.bot.client | Initialising BinanceClient for Futures Testnet.
+2026-05-18 22:38:37 | DEBUG    | trading_bot.bot.client | API credentials loaded successfully.
+2026-05-18 22:38:37 | INFO     | trading_bot.bot.client | BinanceClient initialised — routing to FUTURES_TESTNET_URL: https://testnet.binancefuture.com/fapi
+2026-05-18 22:38:40 | DEBUG    | trading_bot.bot.orders | Received order request | symbol='BTCUSDT'  side='BUY'  type='MARKET'  qty=0.001  price=None
+2026-05-18 22:38:40 | DEBUG    | trading_bot.bot.validators | Validating order input | symbol='BTCUSDT'  side='BUY'  type='MARKET'  qty=0.001  price=None
+2026-05-18 22:38:40 | DEBUG    | trading_bot.bot.validators | Symbol validated: 'BTCUSDT' → 'BTCUSDT'
+2026-05-18 22:38:40 | DEBUG    | trading_bot.bot.validators | Side validated: 'BUY' → 'BUY'
+2026-05-18 22:38:40 | DEBUG    | trading_bot.bot.validators | Order type validated: 'MARKET' → 'MARKET'
+2026-05-18 22:38:40 | DEBUG    | trading_bot.bot.validators | Quantity validated: 0.001
+2026-05-18 22:38:40 | DEBUG    | trading_bot.bot.validators | Validation passed | OrderParams(symbol='BTCUSDT', side='BUY', order_type='MARKET', quantity=0.001, price=None)
+2026-05-18 22:38:40 | DEBUG    | trading_bot.bot.validators | Fetching exchange filters for BTCUSDT …
+2026-05-18 22:38:41 | DEBUG    | trading_bot.bot.validators | LOT_SIZE check passed for qty=0.001 (step=0.0001)
+2026-05-18 22:38:41 | INFO     | trading_bot.bot.orders | Submitting order | symbol=BTCUSDT  side=BUY  type=MARKET  qty=0.001  price=MARKET
+2026-05-18 22:38:41 | INFO     | trading_bot.bot.client | Placing order | symbol=BTCUSDT  side=BUY  type=MARKET  qty=0.001  price=N/A  tif=N/A
+2026-05-18 22:38:42 | DEBUG    | trading_bot.bot.client | Raw API response: {'orderId': 13157219962, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ213d08e1ca3462f5a1b3f5', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779124121538}
+2026-05-18 22:38:42 | INFO     | trading_bot.bot.client | Order accepted | orderId=13157219962  status=NEW  executedQty=0.0000
+2026-05-18 22:38:42 | INFO     | trading_bot.bot.orders | Order result | orderId=13157219962  status=NEW  executedQty=0.0000  avgPrice=0.00
+2026-05-18 22:38:46 | DEBUG    | trading_bot | Logging initialised — file=C:\Users\kultzuki\Coding\Assignment\trading\trading_bot.log (DEBUG+), console (INFO+).
+2026-05-18 22:38:46 | DEBUG    | trading_bot.bot.client | Initialising BinanceClient for Futures Testnet.
+2026-05-18 22:38:46 | DEBUG    | trading_bot.bot.client | API credentials loaded successfully.
+2026-05-18 22:38:46 | INFO     | trading_bot.bot.client | BinanceClient initialised — routing to FUTURES_TESTNET_URL: https://testnet.binancefuture.com/fapi
+2026-05-18 22:38:47 | DEBUG    | trading_bot.bot.orders | Received order request | symbol='BTCUSDT'  side='SELL'  type='LIMIT'  qty=0.001  price=85000.0
+2026-05-18 22:38:47 | DEBUG    | trading_bot.bot.validators | Validating order input | symbol='BTCUSDT'  side='SELL'  type='LIMIT'  qty=0.001  price=85000.0
+2026-05-18 22:38:47 | DEBUG    | trading_bot.bot.validators | Symbol validated: 'BTCUSDT' → 'BTCUSDT'
+2026-05-18 22:38:47 | DEBUG    | trading_bot.bot.validators | Side validated: 'SELL' → 'SELL'
+2026-05-18 22:38:47 | DEBUG    | trading_bot.bot.validators | Order type validated: 'LIMIT' → 'LIMIT'
+2026-05-18 22:38:47 | DEBUG    | trading_bot.bot.validators | Quantity validated: 0.001
+2026-05-18 22:38:47 | DEBUG    | trading_bot.bot.validators | Price validated for LIMIT order: 85000.0
+2026-05-18 22:38:47 | DEBUG    | trading_bot.bot.validators | Validation passed | OrderParams(symbol='BTCUSDT', side='SELL', order_type='LIMIT', quantity=0.001, price=85000.0)
+2026-05-18 22:38:47 | DEBUG    | trading_bot.bot.validators | Fetching exchange filters for BTCUSDT …
+2026-05-18 22:38:49 | DEBUG    | trading_bot.bot.validators | LOT_SIZE check passed for qty=0.001 (step=0.0001)
+2026-05-18 22:38:49 | DEBUG    | trading_bot.bot.validators | PRICE_FILTER check passed for price=85000.0 (tick=0.10)
+2026-05-18 22:38:49 | INFO     | trading_bot.bot.orders | Submitting order | symbol=BTCUSDT  side=SELL  type=LIMIT  qty=0.001  price=85000.0
+2026-05-18 22:38:49 | INFO     | trading_bot.bot.client | Placing order | symbol=BTCUSDT  side=SELL  type=LIMIT  qty=0.001  price=85000.0  tif=GTC
+2026-05-18 22:38:49 | DEBUG    | trading_bot.bot.client | Raw API response: {'orderId': 13157220373, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJe369c9d5b6c02c252613c6', 'price': '85000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779124128669}
+2026-05-18 22:38:49 | INFO     | trading_bot.bot.client | Order accepted | orderId=13157220373  status=NEW  executedQty=0.0000
+2026-05-18 22:38:49 | INFO     | trading_bot.bot.orders | Order result | orderId=13157220373  status=NEW  executedQty=0.0000  avgPrice=0.00

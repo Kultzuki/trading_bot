@@ -1,0 +1,14 @@
+# Core trading library
+python-binance>=1.0.19
+
+# HTTP client (used internally by python-binance)
+requests>=2.31.0
+
+# CLI framework
+typer[all]>=0.12.0
+
+# Rich terminal output
+rich>=13.7.0
+
+# Environment variable loading
+python-dotenv>=1.0.1
